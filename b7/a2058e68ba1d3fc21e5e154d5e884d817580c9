@@ -1,0 +1,31 @@
+packages/process-daemon/src/service.rs
+  s_d83cf67b9dbc5d::t_7dd78ebe559da7 289
+packages/process-daemon/src/service/pipe.rs
+  s_d83cf67b9dbc5d::t_7dd78ebe559da7 4-5
+packages/process-daemon/tests/pipe.rs
+  s_d83cf67b9dbc5d::t_3e03afd38bffca 592,594-595,597-601,604,619-620
+  s_d83cf67b9dbc5d::t_7dd78ebe559da7 591,593,596,602-603,605-618
+packages/process-daemon/src/service/pipe/unix.rs
+  s_d83cf67b9dbc5d::t_7dd78ebe559da7 7,238,268,278-279
+  s_d83cf67b9dbc5d::t_b7ecd5619fd43c 37,125-128,177-183,191,193-200,204-207,216,245-249,255-256,260-262,272,277,280-282,288,294
+  s_d83cf67b9dbc5d::t_e22d56adc25cd4 201-203
+  s_d83cf67b9dbc5d::t_cb475891d4ae73 257-259
+packages/process-daemon/SPEC.md
+  s_d83cf67b9dbc5d::t_7dd78ebe559da7 194-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b7a2058e68ba1d3fc21e5e154d5e884d817580c9",
+  "prompts": {},
+  "sessions": {
+    "s_d83cf67b9dbc5d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a96b-5c4b-7482-9232-8b90d1e4aa1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yinpeng <peng2.yin@ly.com>"
+    }
+  }
+}
