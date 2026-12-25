@@ -1,0 +1,26 @@
+packages/desktop/plugins/file/init.js
+  s_d83cf67b9dbc5d::t_4d0800752154da 16,99,140-152
+packages/desktop/apps/desktop/src/plugin_host/runtime/prebaked_en.json
+  s_d83cf67b9dbc5d::t_488cf54ac7e780 1
+packages/desktop/apps/desktop/src/plugin_host/native/files.rs
+  s_d83cf67b9dbc5d::t_144768211077b0 133-136
+  s_d83cf67b9dbc5d::t_478cabd28f067b 138-139
+packages/desktop/apps/desktop/assets/web-plugin-records-en.json
+  s_d83cf67b9dbc5d::t_488cf54ac7e780 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d2a240b3730f8648a5f02331fc538796f203f442",
+  "prompts": {},
+  "sessions": {
+    "s_d83cf67b9dbc5d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a96b-5c4b-7482-9232-8b90d1e4aa1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yinpeng <peng2.yin@ly.com>"
+    }
+  }
+}
