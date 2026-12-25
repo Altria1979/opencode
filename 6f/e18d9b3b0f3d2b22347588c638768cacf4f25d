@@ -1,0 +1,40 @@
+packages/desktop/crates/session-view/src/style.rs
+  s_d83cf67b9dbc5d::t_0879cc50da50d2 26
+packages/desktop/crates/session-view/src/style/outline.rs
+  s_d83cf67b9dbc5d::t_0879cc50da50d2 728-731
+packages/desktop/crates/session-view/src/media/parse.rs
+  s_d83cf67b9dbc5d::t_3466d32bbe52e1 169-173
+packages/desktop/crates/session-view/src/style/reply.rs
+  s_d83cf67b9dbc5d::t_20531dd17efffd 31,33-34,38-41,44-46,49,62,67-70,81-82
+  s_d83cf67b9dbc5d::t_0879cc50da50d2 1-5,8-12,17-19,47,83-95
+  s_d83cf67b9dbc5d::t_038d10f464a3d1 51-55,57-61
+  s_d83cf67b9dbc5d::t_eeca77d972ae94 6-7,50,56
+  s_d83cf67b9dbc5d::t_6fd10258019764 48
+  s_d83cf67b9dbc5d::t_b7bdb509b106a3 35-37,42-43,71-73,75
+  s_d83cf67b9dbc5d::t_cf2178b4acb743 74,76-80
+  s_d83cf67b9dbc5d::t_c4ab113d197c33 24-27
+  s_d83cf67b9dbc5d::t_3e37674824b15a 20-23,28-30,63-66
+  s_d83cf67b9dbc5d::t_3466d32bbe52e1 13-16,32
+packages/desktop/features/find/src/transcript_index.rs
+  s_d83cf67b9dbc5d::t_0879cc50da50d2 16,562-565,634,638
+packages/desktop/crates/session-view/src/genui/mod.rs
+  s_d83cf67b9dbc5d::t_0879cc50da50d2 172
+packages/desktop/crates/session-view/src/genui/inline.rs
+  s_d83cf67b9dbc5d::t_0879cc50da50d2 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6fe18d9b3b0f3d2b22347588c638768cacf4f25d",
+  "prompts": {},
+  "sessions": {
+    "s_d83cf67b9dbc5d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a96b-5c4b-7482-9232-8b90d1e4aa1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yinpeng <peng2.yin@ly.com>"
+    }
+  }
+}
